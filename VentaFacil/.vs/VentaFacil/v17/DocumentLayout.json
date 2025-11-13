@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\ventaitem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\ventaitem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\venta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\venta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\producto.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\producto.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\formproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\formproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\formventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\formventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\formclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\formclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\basededatos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\basededatos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|c:\\users\\hp\\desktop\\tp final\\ventafacil\\ventafacil\\formventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\formventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\formproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\formproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\ventafacil\\formclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{074048ED-18FC-4F65-8C86-3E17EC0F2C1C}|VentaFacil\\VentaFacil.vbproj|solutionrelative:ventafacil\\formclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Form1.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\Form1.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Form1.vb [Design]",
+              "RelativeToolTip": "VentaFacil\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T16:47:58.871Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Form1.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\Form1.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Form1.vb",
+              "RelativeToolTip": "VentaFacil\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T20:55:48.146Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormClientes.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormClientes.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\FormClientes.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormClientes.vb [Design]",
+              "RelativeToolTip": "VentaFacil\\FormClientes.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T17:17:42.802Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormClientes.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormClientes.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\FormClientes.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormClientes.vb",
+              "RelativeToolTip": "VentaFacil\\FormClientes.vb",
+              "ViewState": "AgIAAKUAAAAAAAAAAADwv6oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T20:57:48.421Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormVentas.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormVentas.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\FormVentas.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormVentas.vb [Design]",
+              "RelativeToolTip": "VentaFacil\\FormVentas.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T17:27:54.932Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormVentas.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormVentas.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\FormVentas.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormVentas.vb",
+              "RelativeToolTip": "VentaFacil\\FormVentas.vb",
+              "ViewState": "AgIAABkBAAAAAAAAAAAUwCQBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T20:57:38.629Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormProductos.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormProductos.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\FormProductos.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormProductos.vb [Design]",
+              "RelativeToolTip": "VentaFacil\\FormProductos.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T17:26:47.695Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormProductos.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormProductos.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\FormProductos.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\FormProductos.vb",
+              "RelativeToolTip": "VentaFacil\\FormProductos.vb",
+              "ViewState": "AgIAAMsAAAAAAAAAAADwv9YAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T20:57:31.041Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Producto.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Producto.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\Producto.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Producto.vb",
+              "RelativeToolTip": "VentaFacil\\Producto.vb",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAkwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T21:04:33.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Venta.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Venta.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\Venta.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Venta.vb",
+              "RelativeToolTip": "VentaFacil\\Venta.vb",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T21:03:58.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VentaItem.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\VentaItem.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\VentaItem.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\VentaItem.vb",
+              "RelativeToolTip": "VentaFacil\\VentaItem.vb",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAswFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T21:05:16.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cliente.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Cliente.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\Cliente.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\Cliente.vb",
+              "RelativeToolTip": "VentaFacil\\Cliente.vb",
+              "ViewState": "AgIAADEAAAAAAAAAAAAswEAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T21:03:30.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BASEDEDATOS.vb",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\BASEDEDATOS.vb",
+              "RelativeDocumentMoniker": "VentaFacil\\BASEDEDATOS.vb",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TP FINAL\\VentaFacil\\VentaFacil\\BASEDEDATOS.vb",
+              "RelativeToolTip": "VentaFacil\\BASEDEDATOS.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-12T18:34:37.625Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
